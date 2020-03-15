@@ -17,7 +17,10 @@ tape('should respond hello', (t) => {
 
 tape('should respond user-agent', (t) => {
   const opts = { headers: { 'User-Agent': 'tape' } }
+<<<<<<< HEAD
 
+=======
+>>>>>>> 38d9d97 (feat: add user-agent endpoint)
   jsonist.get(`${urlBase}/user-agent`, opts, (err, body) => {
     if (err) t.error(err)
 
@@ -26,6 +29,7 @@ tape('should respond user-agent', (t) => {
   })
 })
 
+<<<<<<< HEAD
 tape('should respond b64', (t) => {
   jsonist.get(`${urlBase}/b64/hello`, (err, body) => {
     if (err) t.error(err)
@@ -35,6 +39,8 @@ tape('should respond b64', (t) => {
   })
 })
 
+=======
+>>>>>>> 38d9d97 (feat: add user-agent endpoint)
 tape('cleanup', function (t) {
   server.close()
   t.end()
